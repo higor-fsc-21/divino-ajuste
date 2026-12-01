@@ -39,7 +39,7 @@ export default function LocationMap({ location }: Props) {
 
       <div className="rounded-lg overflow-hidden border border-gray-200">
         <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3969.046549282556!2d-35.2570632240808!3d-5.8490647941342955!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7b255b3c6d75c63%3A0x57bc3bd5ceab785e!2sR.%20Mira%20Mangue%2C%201109c%20-%20Planalto%2C%20Natal%20-%20RN%2C%2059074-856!5e0!3m2!1sen!2sbr!4v1760494608617!5m2!1sen!2sbr"
+          src={`https://www.google.com/maps?q=${location.coordinates.lat},${location.coordinates.lng}&output=embed`}
           width="100%"
           height="300"
           style={{ border: 0 }}
